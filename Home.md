@@ -1,1 +1,1 @@
-Welcome to the JourneyPro wiki!
+Welcome to the JourneyPro Developer Documentation!
