@@ -1,6 +1,4 @@
-Welcome to the JourneyPro wiki!
-
-Project name:
+Project name: Journey Pro
 
 Purpose: Provide a high-level overview of the project, including its goals and objectives.
 
