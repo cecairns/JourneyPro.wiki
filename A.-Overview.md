@@ -1,9 +1,9 @@
 Project name: Journey Pro
 
-Purpose: Provide a high-level overview of the project, including its goals and objectives.
+Purpose: To simplify travel by having multiple tools in one app, enhancing convenience and trip enjoyment.
 
-Brief description:
+Brief description: This is all in one travel app that simplifies trip planning, currency conversion, spending management for travelers, quick emergency info, and sharing to friends/family. Users can easily convert currencies, track their activities for the trip, and track their expenses within a single platform. By having essential travel tools into one place, the app offers a convenient experience, enabling travelers to focus on enjoying their journey.
 
-Main features:
+Main features: tracking trips, tracking activities, tracking expenses, currency conversion, check emergency info, share to friends/family, check map
 
-Technologies used (e.g., Dart/Flutter, FlutterFlow, Firestore, Firebase):
+Technologies Used: Flutter Flow, Firebase
