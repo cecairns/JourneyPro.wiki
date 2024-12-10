@@ -33,7 +33,7 @@ The Journey App is designed to help users plan, document, and reflect on their t
 
 ## Installation
 1. Clone the repository:
-```git clone https://github.com/your-org/journey-app.git```
+`git clone https://github.com/your-org/journey-app.git`
 2. Navigate to the project directory:
 cd journey-app
 3. Install dependencies:
