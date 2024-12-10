@@ -96,8 +96,8 @@ For a full list of API endpoints, visit the [API Reference](https://github.com/c
 - FlutterFlow project files are stored in the `frontend/` directory.
 - Follow the design principles outlined in the [UI Style Guide](https://github.com/cecairns/JourneyPro/wiki/Home/UI-Style-Guide.md).
 - Key screens include:
-> - Home Page: Displays completed trips and survey links.
-> - Add New Trip Page: Includes trip creation and conditional NPS surveys.
+> Home Page: Displays completed trips and survey links.
+> Add New Trip Page: Includes trip creation and conditional NPS surveys.
 
 # Backend Development
 
