@@ -3,7 +3,9 @@ Welcome to the JourneyPro Developer Documentation!This Wiki contains all the res
 Table of Contents
 
 [Introduction](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#introduction)
+
 [Project Setup](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#project-setup)
+
 [Architecture Overview](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#architecture-overview)
 [Development Guidelines](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#development-guidelines)
 [API Documentation](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#api-documentation)
