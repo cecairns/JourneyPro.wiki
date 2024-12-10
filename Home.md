@@ -1,68 +1,65 @@
-Welcome to the JourneyPro Developer Documentation!This Wiki contains all the resources, guidelines, and references needed to contribute to the project effectively.
+# Welcome to the JourneyPro Developer Documentation!
 
-Table of Contents
+This Wiki contains all the resources, guidelines, and references needed to contribute to the project effectively.
 
-[Introduction](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#introduction)
-[Project Setup](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#project-setup)
-[Architecture Overview](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#architecture-overview)
-[Development Guidelines](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#development-guidelines)
-[API Documentation](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#api-documentation)
-[Frontend Development](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#frontend-development)
-[Backend Development](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#backend-development)
-[Database Schema](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#database-schema)
-[Testing and Debugging](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#testing-and-debugging)
-[Deployment Guide](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#deployment-guide)
-[Contributing](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#contributing)
-[FAQs](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#faqs)
+## Table of Contents
 
+1. [Introduction](#introduction)  
+2. [Project Setup](#project-setup)  
+3. [Architecture Overview](#architecture-overview)  
+4. [Development Guidelines](#development-guidelines)  
+5. [API Documentation](#api-documentation)  
+6. [Frontend Development](#frontend-development)  
+7. [Backend Development](#backend-development)  
+8. [Deployment Guide](#deployment-guide)  
+9. [Contributing](#contributing)  
+10. [FAQs](#faqs)  
 
-***
+---
 
-
-# Introduction
+## Introduction
 
 The Journey App is designed to help users plan, document, and reflect on their travel experiences. The app includes features such as:
 
-- Trip creation and management
-- Location-based tagging
-- User feedback (e.g., NPS surveys)
-- Integration with Google Maps API
-- Multi-environment deployment (development, staging, production)
+- **Trip creation and management**  
+- **Location-based tagging**  
+- **User feedback (e.g., NPS surveys)**  
+- **Integration with Google Maps API**  
+- **Multi-environment deployment (development, staging, production)**  
+
+---
+
+## Project Setup
+
+### Prerequisites
+
+- **FlutterFlow** for UI design  
+- **Visual Studio Code** for custom code  
+- **Android Studio** for testing on Android devices  
+
+### Installation
+
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/your-org/journey-app.git
 
 
 ***
 
 
-# Project Setup
+## Architecture Overview
 
-## Prerequisites
-- FlutterFlow for UI design 
-- Visual Studio Code for custom code 
-- Android Studio for testing on Android devices
+### High-Level Design
 
-## Installation
-1. Clone the repository:
-`git clone https://github.com/your-org/journey-app.git`
+The Journey App follows a **three-tier architecture**:
 
-2. Navigate to the project directory:
-`cd journey-app`
+- **Frontend**: Built using FlutterFlow for mobile app interfaces.  
+- **Backend**: Node.js server with RESTful APIs.  
+- **Database**: MySQL for storing user data, trip details, and survey responses.  
 
-3. Install dependencies:
-npm install
+### Folder Structure
 
-
-***
-
-
-# Architecture Overview
-
-## High-Level Design
-The Journey App follows a three-tier architecture:
-
-Frontend: Built using FlutterFlow for mobile app interfaces.
-Backend: Node.js server with RESTful APIs.
-Database: MySQL for storing user data, trip details, and survey responses.
-Folder Structure
+```plaintext
 journey-app/
 ├── frontend/      # FlutterFlow source files
 ├── backend/       # Node.js API server
@@ -70,6 +67,7 @@ journey-app/
 ├── docker/        # Docker configurations
 ├── tests/         # Unit and integration tests
 └── docs/          # Developer documentation
+```
 
 
 ***
@@ -99,17 +97,21 @@ Details about the change, if necessary.
 1. Create Trip
  - Method: POST
  - URL: `/api/trips`
- Body:
+ - Body:
+``` 
  {
    "name": "Trip to Paris",
    "startDate": "2024-12-15",
    "endDate": "2024-12-20"
  }
+```
  - Response:
- {
+```
+{
    "id": "123",
    "status": "success"
 }
+```
 For a full list of API endpoints, visit the [API Reference](https://github.com/cecairns/JourneyPro/wiki/Home/API-Reference.md).
 
 
@@ -121,8 +123,8 @@ For a full list of API endpoints, visit the [API Reference](https://github.com/c
 - FlutterFlow project files are stored in the `frontend/` directory.
 - Follow the design principles outlined in the [UI Style Guide](https://github.com/cecairns/JourneyPro/wiki/Home/UI-Style-Guide.md).
 - Key screens include:
-> Home Page: Displays completed trips and survey links.
-> Add New Trip Page: Includes trip creation and conditional NPS surveys.
+//edit here Home Page: Displays completed trips and survey links.
+Add New Trip Page: Includes trip creation and conditional NPS surveys.
 
 
 ***
