@@ -4,7 +4,6 @@ Table of Contents
 
 [Introduction](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#introduction)
 [Project Setup](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#project-setup)
-
 [Architecture Overview](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#architecture-overview)
 [Development Guidelines](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#development-guidelines)
 [API Documentation](https://github.com/cecairns/JourneyPro/wiki/Home/_edit#api-documentation)
@@ -56,13 +55,15 @@ journey-app/
 ├── docker/        # Docker configurations
 ├── tests/         # Unit and integration tests
 └── docs/          # Developer documentation
-Development Guidelines
 
-Coding Standards
+# Development Guidelines
+
+## Coding Standards
 Follow Airbnb's JavaScript Style Guide for Node.js development.
 Use camelCase for variables and functions, and PascalCase for classes.
 Ensure all code passes ESLint checks before committing.
-Commit Message Format
+
+## Commit Message Format
 Use the following format for commit messages:
 
 [Type] Short description
@@ -72,9 +73,9 @@ Details about the change, if necessary.
 Fixes: #IssueNumber (if applicable)
 Types: feat, fix, refactor, docs, test, chore
 
-API Documentation
+# API Documentation
 
-Endpoints
+## Endpoints
 Create Trip
 Method: POST
 URL: /api/trips
@@ -91,14 +92,15 @@ Response:
 }
 For a full list of API endpoints, visit the [API Reference](https://github.com/cecairns/JourneyPro/wiki/Home/API-Reference.md).
 
-Frontend Development
+# Frontend Development
 
 FlutterFlow project files are stored in the frontend/ directory.
 Follow the design principles outlined in the [UI Style Guide](https://github.com/cecairns/JourneyPro/wiki/Home/UI-Style-Guide.md).
 Key screens include:
 Home Page: Displays completed trips and survey links.
 Add New Trip Page: Includes trip creation and conditional NPS surveys.
-Backend Development
+
+# Backend Development
 
 RESTful API server built in Node.js.
 Key modules:
@@ -119,7 +121,8 @@ Unit tests: Located in the tests/unit/ directory.
 Integration tests: Located in the tests/integration/ directory.
 Run all tests:
 npm test
-Deployment Guide
+
+## Deployment Guide
 
 Environment Variables: Set up .env files for each environment:
 development.env
@@ -128,22 +131,23 @@ production.env
 Docker Deployment:
 Build and run:
 docker-compose up --build
-Contributing
+
+# Contributing
 
 We welcome contributions! Follow these steps:
 
-Fork the repository.
-Create a feature branch:
+1. Fork the repository.
+2. Create a feature branch:
 git checkout -b feature/my-feature
-Submit a pull request.
-Refer to the [Contribution Guidelines](https://github.com/cecairns/JourneyPro/wiki/Home/CONTRIBUTING.md) for detailed instructions.
+3. Submit a pull request.
+4. Refer to the [Contribution Guidelines](https://github.com/cecairns/JourneyPro/wiki/Home/CONTRIBUTING.md) for detailed instructions.
 
-FAQs
+# FAQs
 
-How do I update the Google Maps API key?
+**How do I update the Google Maps API key?**
 Update the GOOGLE_MAPS_API_KEY environment variable in the .env file.
 
-Why does the NPS survey not show on the Home Page?
+**Why does the NPS survey not show on the Home Page?**
 Ensure the user has completed a trip. Surveys are triggered conditionally based on app logic.
 
 This documentation is a living document. Feel free to contribute improvements via pull requests! 
