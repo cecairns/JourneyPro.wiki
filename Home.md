@@ -33,11 +33,11 @@ The Journey App is designed to help users plan, document, and reflect on their t
 
 ## Installation
 1. Clone the repository:
-
 `git clone https://github.com/your-org/journey-app.git`
-2. Navigate to the project directory:
 
+2. Navigate to the project directory:
 `cd journey-app`
+
 3. Install dependencies:
 npm install
 
@@ -60,10 +60,10 @@ journey-app/
 
 # Development Guidelines
 
-## Coding Standards
-Follow Airbnb's JavaScript Style Guide for Node.js development.
-Use camelCase for variables and functions, and PascalCase for classes.
-Ensure all code passes ESLint checks before committing.
+## Coding Standards 
+- Use camelCase for variables and functions, and PascalCase for classes.
+- Ensure all work does not have any conflicts with previous work.
+- Do frequent pull requests to have the most up to date code. 
 
 ## Commit Message Format
 Use the following format for commit messages:
@@ -72,26 +72,23 @@ Use the following format for commit messages:
 
 Details about the change, if necessary.
 
-Fixes: #IssueNumber (if applicable)
-Types: feat, fix, refactor, docs, test, chore
-
 # API Documentation
 
 ## Endpoints
-Create Trip
-Method: POST
-URL: /api/trips
-Body:
-{
-  "name": "Trip to Paris",
-  "startDate": "2024-12-15",
-  "endDate": "2024-12-20"
-}
-Response:
-{
-  "id": "123",
-  "status": "success"
-}
+1. Create Trip
+> - Method: POST
+> - URL: `/api/trips`
+> > Body:
+> > {
+> >   "name": "Trip to Paris",
+> >   "startDate": "2024-12-15",
+> >   "endDate": "2024-12-20"
+> > }
+> - Response:
+> > {
+> >   "id": "123",
+> >   "status": "success"
+> > }
 For a full list of API endpoints, visit the [API Reference](https://github.com/cecairns/JourneyPro/wiki/Home/API-Reference.md).
 
 # Frontend Development
