@@ -9,7 +9,7 @@ The HEART framework helps in defining and measuring user experience metrics, foc
 - **Retention**: Looks at how often users come back to the app over time.
 - **Task Success**: Monitors how successfully users complete tasks within the app.
 
-### Metrics Collection (formerly METRICS.md)
+### Metrics Collection
 
 #### Metric 1 - NPS (Net Promoter Score)
 - **Collection Method**: At the end of the "Golden Path" or other major user flows, users are prompted with an NPS question. Their responses (a score between 0–10) are recorded in the backend database. This data is later aggregated to calculate the overall NPS score.
