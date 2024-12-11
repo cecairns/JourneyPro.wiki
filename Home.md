@@ -56,6 +56,52 @@ The Journey App follows a **three-tier architecture**:
 - **Frontend**: Built using FlutterFlow for mobile app interfaces.  
 - **Backend**: Node.js server with RESTful APIs.  
 - **Database**: MySQL for storing user data, trip details, and survey responses. 
+### JSON Schemas
+
+#### User Schema
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "User",
+  "description": "Schema for user documents in Firestore",
+  "type": "object",
+  "properties": {
+    "NPS": {
+      "description": "Net Promoter Score of the user",
+      "type": "string"
+    },
+    "bio": {
+      "description": "The user's biography",
+      "type": "string"
+    },
+    "created_time": {
+      "description": "The time when the user was created",
+      "type": "string",
+      "format": "date-time"
+    },
+    "display_name": {
+      "description": "The display name of the user",
+      "type": "string"
+    },
+    "email": {
+      "description": "The email address of the user",
+      "type": "string",
+      "format": "email"
+    },
+    "photo_url": {
+      "description": "The URL of the user's profile photo",
+      "type": "string",
+      "format": "uri"
+    },
+    "uid": {
+      "description": "The unique identifier of the user",
+      "type": "string"
+    }
+  },
+  "required": ["created_time", "display_name", "email", "uid"]
+}
+
 
 ### Folder Structure
 
