@@ -15,44 +15,7 @@ This section details the configuration and usage of various services integrated 
 ---
 
 ### Cloud Functions
-- **Overview**:
-    - **Firebase Cloud Functions** are used to handle backend operations triggered by specific events, such as creating or updating trip data, sending notifications, or calculating costs for shared trips.
-    
-- **Triggers**:
-    - **HTTP Triggers**: Some cloud functions are invoked via HTTP requests from the app (e.g., for saving trip data, processing user input, etc.).
-    - **Firestore Triggers**: Functions can be triggered by changes in Firestore, such as document creation, updates, or deletions. For example, when a user adds a new trip, a function may be called to update other related data (e.g., cost calculation or trip summaries).
-    
-- **Code**:
-    - Firebase Cloud Functions are written in **Node.js** and are deployed using Firebase CLI. Each function is responsible for performing specific operations, such as saving trip details or sending notifications.
-    
-    Example of a Cloud Function to save trip data:
-    ```javascript
-    const functions = require('firebase-functions');
-    const admin = require('firebase-admin');
-    admin.initializeApp();
-
-    exports.saveTripData = functions.https.onRequest((req, res) => {
-        const { userId, tripName, startDate, endDate, destination, notes } = req.body;
-        return admin.firestore().collection('trips').add({
-            userId,
-            tripName,
-            startDate,
-            endDate,
-            destination,
-            notes,
-        }).then(() => {
-            res.status(200).send({ status: 'success', message: 'Trip data saved successfully' });
-        }).catch((error) => {
-            res.status(500).send({ status: 'error', message: error.message });
-        });
-    });
-    ```
-
-- **Code Documentation**:
-    - All cloud function code is documented within the Firebase project, with clear comments explaining the logic behind each trigger and function. Each function has a description in the code header, as well as parameters and expected outputs.
-
-- **Deployment**:
-    - Cloud functions are deployed using Firebase CLI by running `firebase deploy --only functions` in the terminal. This ensures the latest version of the functions is always live.
+Do we have any???!!!
 
 ---
 
@@ -63,7 +26,7 @@ This section details the configuration and usage of various services integrated 
     - For example, users can only access their own data and cannot modify others’ trip information.
     
     Example of Firestore security rules:
-    ```json
+```json
     service cloud.firestore {
       match /databases/{database}/documents {
         match /users/{userId} {
@@ -78,7 +41,7 @@ This section details the configuration and usage of various services integrated 
         }
       }
     }
-    ```
+```
 
     - Rules are set in the Firebase Console under **Firestore Database > Rules**, ensuring secure access to sensitive data while allowing authorized users to interact with the database.
 
