@@ -1,14 +1,24 @@
-## Project Name
-Journey Pro
+## Overview
 
-## Purpose
-To simplify travel by having multiple tools in one app, enhancing convenience and trip enjoyment.
+### Project name:
+JourneyPro
 
-## Brief Description
-This is all in one travel app that simplifies trip planning, currency conversion, spending management for travelers, quick emergency info, and sharing to friends/family. Users can easily convert currencies, track their activities for the trip, and track their expenses within a single platform. By having essential travel tools into one place, the app offers a convenient experience, enabling travelers to focus on enjoying their journey.
+### Purpose:
+JourneyPro is designed to simplify the trip planning process for individuals and groups. The app allows users to create and manage trips, track expenses, collaborate on activities, and access essential travel tools such as currency converters.
 
-## Main Features
-Tracking trips, tracking activities, tracking expenses, currency conversion, check emergency info, share to friends/family, check map
+### Brief description:
+JourneyPro is a full-stack mobile application built with Flutter/Dart that helps users plan and manage their trips, from budgeting to organizing activities. It supports multiple users, enabling group collaboration on shared trips, and integrates with various external APIs for enhanced functionality.
 
-## Technologies Used
-Flutter Flow, Firebase
+### Main Features:
+- **Trip Planning:** Users can create individual and group trips, set start and end dates, and add destinations.
+- **Expense Tracking:** The app allows users to add expenses, track costs, and manage group payments.
+- **Activity Management:** Users can suggest, vote on, and add activities to the trip’s itinerary.
+- **Currency Converter:** Built-in tool for converting currencies during international travel.
+- **Collaborative Features:** Group trip planning with shared access to activities, expenses, and other trip details.
+
+### Technologies Used:
+- **Flutter/Dart:** For building the mobile app's user interface and handling frontend logic.
+- **FlutterFlow:** Used for rapid prototyping and designing the app’s interface.
+- **Firebase:** Provides backend services, including Authentication, Firestore (NoSQL database), and Firebase Cloud Functions for business logic.
+- **External APIs:** For currency conversion and other travel-related data.
+---
