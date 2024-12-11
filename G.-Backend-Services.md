@@ -26,7 +26,7 @@ Do we have any???!!!
     - For example, users can only access their own data and cannot modify others’ trip information.
     
     Example of Firestore security rules:
-```json
+```
     service cloud.firestore {
       match /databases/{database}/documents {
         match /users/{userId} {
@@ -43,7 +43,7 @@ Do we have any???!!!
     }
 ```
 
-    - Rules are set in the Firebase Console under **Firestore Database > Rules**, ensuring secure access to sensitive data while allowing authorized users to interact with the database.
+- Rules are set in the Firebase Console under **Firestore Database > Rules**, ensuring secure access to sensitive data while allowing authorized users to interact with the database.
 
 ---
 
