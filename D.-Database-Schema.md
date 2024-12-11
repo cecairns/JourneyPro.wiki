@@ -6,12 +6,7 @@ The **JourneyPro** app utilizes Firebase Firestore as its NoSQL database solutio
 ---
 
 ## Database Diagram:
-*A visual representation of the collections and documents in your Firestore database will help convey the structure clearly. You can use diagramming tools like Lucidchart, Draw.io, or Figma to create this diagram.*
-
-- **Users Collection**: Stores individual user data, including profile information.
-- **Trips Collection**: Stores trip-specific data, including trip details, dates, activities, and expenses.
-- **Activities Subcollection**: Inside each trip document, stores activity details like name, date, and description.
-- **Expenses Subcollection**: Inside each trip document, stores expense data like amount, description, and receipts.
+**TODO**
 
 ---
 
@@ -146,3 +141,55 @@ The following JSON schema provides the structure for how data is stored and vali
   },
   "required": ["uid", "email", "display_name"]
 }
+
+```
+
+**Trip Document Schema:**
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trip",
+  "description": "Schema for trip documents in Firestore",
+  "type": "object",
+  "properties": {
+    "startDate": {
+      "description": "The start date of the trip",
+      "type": "string",
+      "format": "date-time"
+    },
+    "endDate": {
+      "description": "The end date of the trip",
+      "type": "string",
+      "format": "date-time"
+    },
+    "address": {
+      "description": "The address of the trip destination",
+      "type": "string"
+    },
+    "notes": {
+      "description": "Any additional notes related to the trip",
+      "type": "string"
+    },
+    "longlat": {
+      "description": "Geographical coordinates of the trip destination",
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "user": {
+      "description": "Reference to the user who created the trip",
+      "type": "string"
+    },
+    "otherUsers": {
+      "description": "List of other users participating in the trip",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": ["startDate", "endDate", "address", "user"]
+}
+
+```
