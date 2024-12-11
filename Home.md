@@ -56,7 +56,7 @@ The Journey App follows a **three-tier architecture**:
 - **Frontend**: Built using FlutterFlow for mobile app interfaces.  
 - **Backend**: Node.js server with RESTful APIs.  
 - **Database**: MySQL for storing user data, trip details, and survey responses. 
-### JSON Schemas
+### Database JSON Schemas
 
 #### User Schema
 
@@ -101,7 +101,85 @@ The Journey App follows a **three-tier architecture**:
   },
   "required": ["created_time", "display_name", "email", "uid"]
 }
-
+```
+#### Trips Schema
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Trip",
+  "description": "Schema for trip documents in Firestore",
+  "type": "object",
+  "properties": {
+    "address": {
+      "description": "The address of the trip location",
+      "type": "string"
+    },
+    "city": {
+      "description": "The city of the trip location",
+      "type": "string"
+    },
+    "country": {
+      "description": "The country code of the trip location",
+      "type": "string"
+    },
+    "dateStart": {
+      "description": "The start date of the trip",
+      "type": "string",
+      "format": "date"
+    },
+    "dateEnd": {
+      "description": "The end date of the trip",
+      "type": "string",
+      "format": "date"
+    },
+    "longlat": {
+      "description": "The geographic coordinates of the trip location",
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "notes": {
+      "description": "Notes about the trip",
+      "type": "string"
+    },
+    "otherUsers": {
+      "description": "List of other users participating in the trip",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "activities": {
+      "description": "A collection of activities for the trip",
+      "type": "object",
+      "properties": {
+        "Category": { "type": "string" },
+        "address": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "desc": { "type": "string" },
+        "placeName": { "type": "string" }
+      }
+    },
+    "expenses": {
+      "description": "A collection of expenses for the trip",
+      "type": "object",
+      "properties": {
+        "cost": { "type": "number" },
+        "currency": { "type": "string" },
+        "desc": { "type": "string" },
+        "name": { "type": "string" },
+        "owesMoney": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "receipts": { "type": "string", "format": "uri" }
+      }
+    }
+  },
+  "required": ["address", "city", "country", "dateStart", "longlat", "user"]
+}
+```
 
 ### Folder Structure
 
