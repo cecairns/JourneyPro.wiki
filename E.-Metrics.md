@@ -1,5 +1,3 @@
-## E. Metrics
-
 ### Metrics Description - HEART Framework
 ![HEART Framework](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/HEART%20Framework.png)
 
@@ -32,3 +30,4 @@ The HEART framework helps in defining and measuring user experience metrics, foc
 #### Metric 5 - CTR (Click Through Rate)
 - **Collection Method**: Firebase Analytics dashboard shows the amount of clicks on specific buttons. This is tracked automatically for all users by Firebase.
 - **Purpose**: Helps measure user progression through key paths in the app and identifies where drop-offs might occur in the Golden Path.
+
