@@ -6,7 +6,7 @@ The **JourneyPro** app utilizes Firebase Firestore as its NoSQL database solutio
 ---
 
 ## Database Diagram:
-**TODO**
+![Database Schema Diagram](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/DatabaseDiagram.png)
 
 ---
 
