@@ -2,7 +2,8 @@
 The purpose of the JourneyPro app is to provide a comprehensive, user-friendly platform for travelers to plan, organize, and share their trips. It allows individuals and groups to easily manage travel details, including trip planning, activity scheduling, expense tracking, and currency conversion. The app's architecture is designed to be flexible, scalable, and efficient, offering a seamless experience across the frontend and backend, while integrating essential third-party services for enhanced functionality.
 
 ## Architecture Diagram
-Visual representation of the system architecture, showing the interaction between different components.
+- **Signup/Login Page:**
+![Picture of the front and backend architecture of the login and signup pages](src/LoginSignupArchitecture.png)
 
 ## Frontend Architecture
 The frontend of the JourneyPro app is built with Flutter/Dart and designed using FlutterFlow for rapid prototyping. The architecture is based on a clean architecture pattern, separating business logic from UI code for better maintainability. Key components include:
