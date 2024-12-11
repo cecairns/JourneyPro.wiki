@@ -152,33 +152,37 @@ The following JSON schema provides the structure for how data is stored and vali
   "description": "Schema for trip documents in Firestore",
   "type": "object",
   "properties": {
-    "startDate": {
+    "address": {
+      "description": "The address of the trip location",
+      "type": "string"
+    },
+    "city": {
+      "description": "The city of the trip location",
+      "type": "string"
+    },
+    "country": {
+      "description": "The country code of the trip location",
+      "type": "string"
+    },
+    "dateStart": {
       "description": "The start date of the trip",
       "type": "string",
-      "format": "date-time"
+      "format": "date"
     },
-    "endDate": {
+    "dateEnd": {
       "description": "The end date of the trip",
       "type": "string",
-      "format": "date-time"
-    },
-    "address": {
-      "description": "The address of the trip destination",
-      "type": "string"
-    },
-    "notes": {
-      "description": "Any additional notes related to the trip",
-      "type": "string"
+      "format": "date"
     },
     "longlat": {
-      "description": "Geographical coordinates of the trip destination",
+      "description": "The geographic coordinates of the trip location",
       "type": "array",
       "items": {
         "type": "number"
       }
     },
-    "user": {
-      "description": "Reference to the user who created the trip",
+    "notes": {
+      "description": "Notes about the trip",
       "type": "string"
     },
     "otherUsers": {
@@ -187,9 +191,35 @@ The following JSON schema provides the structure for how data is stored and vali
       "items": {
         "type": "string"
       }
+    },
+    "activities": {
+      "description": "A collection of activities for the trip",
+      "type": "object",
+      "properties": {
+        "Category": { "type": "string" },
+        "address": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "desc": { "type": "string" },
+        "placeName": { "type": "string" }
+      }
+    },
+    "expenses": {
+      "description": "A collection of expenses for the trip",
+      "type": "object",
+      "properties": {
+        "cost": { "type": "number" },
+        "currency": { "type": "string" },
+        "desc": { "type": "string" },
+        "name": { "type": "string" },
+        "owesMoney": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "receipts": { "type": "string", "format": "uri" }
+      }
     }
   },
-  "required": ["startDate", "endDate", "address", "user"]
+  "required": ["address", "city", "country", "dateStart", "longlat", "user"]
 }
 
 ```
