@@ -68,11 +68,11 @@ Do we have any???!!!
         - **Content Changes**: Dynamically change app content, like currency exchange rates or promotional banners, based on time or region.
     
     Example configuration to toggle a feature:
-    ```json
+```json
     {
       "showNewFeature": true
     }
-    ```
+```
     - **Updating Components**:
         - When an update is needed, developers can push new configurations through the Firebase Console, and the app will automatically fetch the latest settings on the next app launch or session.
 
