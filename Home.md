@@ -54,8 +54,8 @@ The Journey App is designed to help users plan, document, and reflect on their t
 The Journey App follows a **three-tier architecture**:
 
 - **Frontend**: Built using FlutterFlow for mobile app interfaces.  
-- **Backend**: Node.js server with RESTful APIs.  
-- **Database**: MySQL for storing user data, trip details, and survey responses. 
+- **Backend**:   
+- **Database**: Firestore (NoSQL, document-oriented) for storing user data, trip details, and survey responses.
 ### Database JSON Schemas
 
 #### User Schema
