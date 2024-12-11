@@ -73,7 +73,8 @@ Do we have any???!!!
       "showNewFeature": true
     }
 ```
-    - **Updating Components**:
-        - When an update is needed, developers can push new configurations through the Firebase Console, and the app will automatically fetch the latest settings on the next app launch or session.
 
-    - **Use Case**: Remote configuration is used for A/B testing different features, controlling feature rollouts, or adjusting app settings without requiring a new app release.
+- **Updating Components**:
+   - When an update is needed, developers can push new configurations through the Firebase Console, and the app will automatically fetch the latest settings on the next app launch or session.
+
+- **Use Case**: Remote configuration is used for A/B testing different features, controlling feature rollouts, or adjusting app settings without requiring a new app release.
