@@ -20,5 +20,5 @@ JourneyPro is a full-stack mobile application built with Flutter/Dart that helps
 - **Flutter/Dart:** For building the mobile app's user interface and handling frontend logic.
 - **FlutterFlow:** Used for rapid prototyping and designing the app’s interface.
 - **Firebase:** Provides backend services, including Authentication, Firestore (NoSQL database), and Firebase Cloud Functions for business logic.
-- **External APIs:** For currency conversion and other travel-related data.
+- **External APIs:** Google map API
 ---
