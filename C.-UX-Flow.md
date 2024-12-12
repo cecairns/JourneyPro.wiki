@@ -3,8 +3,8 @@ The JourneyPro app is designed to provide an intuitive and seamless user experie
 
 ## Wireframes
 ![Wireframe of the application](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/Wireframe-1.jpg)
-![Wireframe of the application](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/AppScreenFlow.jpg)
+![Wireframe of the application](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/Wireframe-2.jpg)
 
 
 ## App Screen Flow
-![App Screen Flow](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/Wireframe-1.jpg)
+![Wireframe of the application](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/AppScreenFlow.jpg)
