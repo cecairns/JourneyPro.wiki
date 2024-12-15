@@ -2,21 +2,6 @@
 
 This Wiki contains all the resources, guidelines, and references needed to contribute to the project effectively.
 
-## Table of Contents
-
-1. [Overview](#Overview)  
-2. [Project Setup](#project-setup)  
-3. [Architecture Overview](#architecture-overview)  
-4. [Development Guidelines](#development-guidelines)  
-5. [API Documentation](#api-documentation)  
-6. [Frontend Development](#frontend-development)  
-7. [Backend Development](#backend-development)  
-8. [Deployment Guide](#deployment-guide)  
-9. [Contributing](#contributing)  
-10. [FAQs](#faqs)  
-
----
-
 ## Overview
 
 ### Project name:
@@ -41,30 +26,3 @@ JourneyPro is a full-stack mobile application built with Flutter/Dart that helps
 - **Firebase:** Provides backend services, including Authentication, Firestore (NoSQL database), and Firebase Cloud Functions for business logic.
 - **External APIs:** For currency conversion and other travel-related data.
 ---
-
-## Project Setup
-
-### Prerequisites
-
-- **FlutterFlow** for UI design  
-- **Visual Studio Code** for custom code  
-- **Android Studio** for testing on Android devices  
-
-### Installation
-
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/your-org/journey-app.git
-
-
-***
-
-# FAQs
-
-## How do I update the Google Maps API key?
-Update the GOOGLE_MAPS_API_KEY environment variable in the .env file.
-
-## Why does the NPS survey not show on the Home Page?
-Ensure the user has completed a trip. Surveys are triggered conditionally based on app logic.
-
-This documentation is a living document. Feel free to contribute improvements via pull requests! 
