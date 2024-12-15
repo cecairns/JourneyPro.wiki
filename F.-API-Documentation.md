@@ -44,29 +44,6 @@ This section documents the Web APIs and custom cloud functions used by the Journ
           "status": "OK"
       }
       ```
-
-#### Custom Cloud Function Request and Response Example
-
-- **POST Request for Saving Trip Data**
-    - **Request**:
-      ```json
-      {
-          "userId": "12345",
-          "tripName": "Paris Vacation",
-          "startDate": "2024-12-23T00:00:00Z",
-          "endDate": "2024-12-27T00:00:00Z",
-          "destination": "Paris, France",
-          "notes": "Excited for sightseeing and trying local food!"
-      }
-      ```
-    - **Response**:
-      ```json
-      {
-          "status": "success",
-          "message": "Trip data saved successfully"
-      }
-      ```
-
 ---
 
 ### Authentication
