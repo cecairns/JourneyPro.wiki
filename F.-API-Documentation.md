@@ -16,30 +16,6 @@ This section documents the Web APIs and custom cloud functions used by the Journ
         - Places API
         - Static Maps
 
-- **Custom Backend API (Cloud Functions)**
-
-    - **Purpose**: Handles data retrieval and processing for the app, such as saving user details, trip data, and activity details to the Firebase Firestore.
-    - **Example Endpoint**: `/api/saveTripData`
-    - **Request Method**: `POST`
-    - **Request Body**:
-        ```json
-        {
-            "userId": "string",
-            "tripName": "string",
-            "startDate": "timestamp",
-            "endDate": "timestamp",
-            "destination": "string",
-            "notes": "string"
-        }
-        ```
-    - **Response Format**:
-        ```json
-        {
-            "status": "success",
-            "message": "Trip data saved successfully"
-        }
-        ```
-
 ---
 
 ### Request and Response Formats
