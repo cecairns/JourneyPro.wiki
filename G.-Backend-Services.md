@@ -15,7 +15,8 @@ This section details the configuration and usage of various services integrated 
 ---
 
 ### Cloud Functions
-Do we have any???!!!
+
+We did not use any cloud functions in the creation of this application. 
 
 ---
 
