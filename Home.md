@@ -4,4 +4,5 @@ This Wiki contains all the resources, guidelines, and references needed to contr
 
 # Table of Contents
 
-- [Architecture](https://github.com/your-repo/wiki/Architecture)
+- [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
+- [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
