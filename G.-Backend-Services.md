@@ -58,7 +58,7 @@ We did not use any cloud functions in the creation of this application.
 
 ---
 
-### Metrics/Analytics
+## Metrics/Analytics
 - **Collection Method**:
     - The Journey App integrates **Firebase Analytics** for tracking key metrics such as:
         - **Daily Active Users (DAU)**: Tracked automatically by Firebase Analytics, based on user sessions and activity.
