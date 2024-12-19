@@ -1,4 +1,14 @@
-### Metrics Description - HEART Framework
+## Table of Contents
+
+- [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
+- [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
+- [UX Flow](https://github.com/cecairns/JourneyPro/wiki/C.-UX-Flow)
+- [Database Schema](https://github.com/cecairns/JourneyPro/wiki/D.-Database-Schema)
+- [Metrics](https://github.com/cecairns/JourneyPro/wiki/E.-Metrics)
+- [API Documentation](https://github.com/cecairns/JourneyPro/wiki/F.-API-Documentation)
+- [Backend Services](https://github.com/cecairns/JourneyPro/wiki/G.-Backend-Services)
+
+## Metrics Description - HEART Framework
 ![HEART Framework](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/HEART%20Framework.png)
 
 The HEART framework helps in defining and measuring user experience metrics, focusing on five key areas:
@@ -9,7 +19,7 @@ The HEART framework helps in defining and measuring user experience metrics, foc
 - **Retention**: Looks at how often users come back to the app over time.
 - **Task Success**: Monitors how successfully users complete tasks within the app.
 
-### Metrics Collection
+## Metrics Collection
 
 #### Metric 1 - NPS (Net Promoter Score)
 - **Collection Method**: At the end of the "Golden Path" or other major user flows, users are prompted with an NPS question. Their responses (a score between 0–10) are recorded in the backend database. This data is later aggregated to calculate the overall NPS score.
