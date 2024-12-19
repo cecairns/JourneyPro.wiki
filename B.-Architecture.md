@@ -15,7 +15,10 @@ The purpose of the JourneyPro app is to provide a comprehensive, user-friendly p
 - **Signup/Login Page:**
 
 ![Picture of the front and backend architecture of the login and signup pages](https://github.com/cecairns/JourneyPro/blob/main/src/LoginSignupArchitecture.png)
-- **FINISH THIS SECTION**
+
+- **Home Page:**
+
+![Picture of the front and backend architecture of the home page](https://github.com/cecairns/JourneyPro/blob/main/src/Wiki/Homepage.png)
 
 ## Frontend Architecture
 The frontend of the JourneyPro app is built with Flutter/Dart and designed using FlutterFlow for rapid prototyping. The architecture is based on a clean architecture pattern, separating business logic from UI code for better maintainability. Key components include:
