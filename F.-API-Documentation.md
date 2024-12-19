@@ -8,12 +8,12 @@
 - [API Documentation](https://github.com/cecairns/JourneyPro/wiki/F.-API-Documentation)
 - [Backend Services](https://github.com/cecairns/JourneyPro/wiki/G.-Backend-Services)
 
-#### Purpose
+## Purpose
 This section documents the Web APIs and custom cloud functions used by the Journey App. It includes details of API endpoints, request methods, data formats, and authentication mechanisms.
 
 ---
 
-### API Endpoints
+## API Endpoints
 
 - **Google Maps API**
 
@@ -28,7 +28,7 @@ This section documents the Web APIs and custom cloud functions used by the Journ
 
 ---
 
-### Request and Response Formats
+## Request and Response Formats
 
 #### Google Maps API Request and Response Example
 
@@ -56,7 +56,7 @@ This section documents the Web APIs and custom cloud functions used by the Journ
       ```
 ---
 
-### Authentication
+## Authentication
 
 - **API Keys**: For external APIs like Google Maps, API keys are used to authenticate and authorize requests.
     - **Key Management**: The API keys are stored securely in environment variables and are never hard-coded in the app source code.
