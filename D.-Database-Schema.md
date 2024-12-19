@@ -1,4 +1,14 @@
-# Database Schema
+## Table of Contents
+
+- [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
+- [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
+- [UX Flow](https://github.com/cecairns/JourneyPro/wiki/C.-UX-Flow)
+- [Database Schema](https://github.com/cecairns/JourneyPro/wiki/D.-Database-Schema)
+- [Metrics](https://github.com/cecairns/JourneyPro/wiki/E.-Metrics)
+- [API Documentation](https://github.com/cecairns/JourneyPro/wiki/F.-API-Documentation)
+- [Backend Services](https://github.com/cecairns/JourneyPro/wiki/G.-Backend-Services)
+
+## Database Schema
 
 ## Purpose:
 The **JourneyPro** app utilizes Firebase Firestore as its NoSQL database solution to store and manage user data, trip details, activities, expenses, and other app-related information. Firestore's flexible, scalable structure allows for real-time syncing, which is critical for collaborative features like group trip management and expense tracking. This section provides a detailed overview of the structure of the Firestore database, including collections, documents, fields, and data types.
