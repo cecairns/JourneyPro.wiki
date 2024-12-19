@@ -1,9 +1,19 @@
-#### Purpose
+## Table of Contents
+
+- [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
+- [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
+- [UX Flow](https://github.com/cecairns/JourneyPro/wiki/C.-UX-Flow)
+- [Database Schema](https://github.com/cecairns/JourneyPro/wiki/D.-Database-Schema)
+- [Metrics](https://github.com/cecairns/JourneyPro/wiki/E.-Metrics)
+- [API Documentation](https://github.com/cecairns/JourneyPro/wiki/F.-API-Documentation)
+- [Backend Services](https://github.com/cecairns/JourneyPro/wiki/G.-Backend-Services)
+
+## Purpose
 This section details the configuration and usage of various services integrated into the Journey App, including authentication, cloud functions, database security, metrics/analytics, and remote configuration.
 
 ---
 
-### Authentication
+## Authentication
 - **Configuration and Usage**:
     - **Authentication Method**: The Journey App uses **Firebase Authentication** to manage user logins and sign-ups. It supports multiple authentication methods:
         - **Email/Password**: Users can create an account using their email and a password.
@@ -14,13 +24,13 @@ This section details the configuration and usage of various services integrated 
 
 ---
 
-### Cloud Functions
+## Cloud Functions
 
 We did not use any cloud functions in the creation of this application. 
 
 ---
 
-### Database Security
+## Database Security
 - **Security Rules**:
     - Firebase Firestore database security is handled using **Firestore Security Rules**.
     - **Read/Write Rules** are set based on user authentication state and document ownership.
@@ -61,7 +71,7 @@ We did not use any cloud functions in the creation of this application.
 
 ---
 
-### Remote Configuration
+## Remote Configuration
 - **Usage**:
     - **Firebase Remote Config** is used to control and modify app settings remotely without requiring users to update their app.
     - Remote configurations are applied to **UI features**, **in-app messaging**, and **app behavior**. For example:
