@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 
 - [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
 - [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
