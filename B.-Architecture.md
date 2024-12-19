@@ -1,3 +1,13 @@
+## Table of Contents
+
+- [Overview](https://github.com/cecairns/JourneyPro/wiki/A.-Overview)
+- [Architecture](https://github.com/cecairns/JourneyPro/wiki/B.-Architecture)
+- [UX Flow](https://github.com/cecairns/JourneyPro/wiki/C.-UX-Flow)
+- [Database Schema](https://github.com/cecairns/JourneyPro/wiki/D.-Database-Schema)
+- [Metrics](https://github.com/cecairns/JourneyPro/wiki/E.-Metrics)
+- [API Documentation](https://github.com/cecairns/JourneyPro/wiki/F.-API-Documentation)
+- [Backend Services](https://github.com/cecairns/JourneyPro/wiki/G.-Backend-Services)
+
 ## Purpose
 The purpose of the JourneyPro app is to provide a comprehensive, user-friendly platform for travelers to plan, organize, and share their trips. It allows individuals and groups to easily manage travel details, including trip planning, activity scheduling, expense tracking, and currency conversion. The app's architecture is designed to be flexible, scalable, and efficient, offering a seamless experience across the frontend and backend, while integrating essential third-party services for enhanced functionality.
 
